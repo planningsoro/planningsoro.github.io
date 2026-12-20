@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide data-theme="ivory" class="js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>소로플래닝 SORO PLANNING — 공간의 기획과 설계</title>
+<meta name="description" content="소로플래닝은 전시와 공공디자인, 팝업과 학술용역을 하나의 흐름으로 다루는 공간디자인 스튜디오입니다. 기획에서 설계·시공·연출까지, 공간의 전 과정을 함께합니다.">
+<meta name="author" content="소로플래닝 이유나">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#F7F5F0">
+<link rel="canonical" href="https://soroplan.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="소로플래닝 SORO PLANNING">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="소로플래닝 SORO PLANNING — 공간의 기획과 설계">
+<meta property="og:description" content="소로플래닝은 전시와 공공디자인, 팝업과 학술용역을 하나의 흐름으로 다루는 공간디자인 스튜디오입니다. 기획에서 설계·시공·연출까지, 공간의 전 과정을 함께합니다.">
+<meta property="og:url" content="https://soroplan.com/">
+<meta property="og:image" content="https://soroplan.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="소로플래닝 — 공간을 기획하고, 설계하고, 그 안의 경험을 만듭니다.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="소로플래닝 SORO PLANNING — 공간의 기획과 설계">
+<meta name="twitter:description" content="소로플래닝은 전시와 공공디자인, 팝업과 학술용역을 하나의 흐름으로 다루는 공간디자인 스튜디오입니다. 기획에서 설계·시공·연출까지, 공간의 전 과정을 함께합니다.">
+<meta name="twitter:image" content="https://soroplan.com/og-image.png">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&amp;family=Hahmlet:wght@100..900&amp;display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "소로플래닝", "alternateName": "SORO PLANNING", "url": "https://soroplan.com/", "image": "https://soroplan.com/og-image.png", "description": "소로플래닝은 전시와 공공디자인, 팝업과 학술용역을 하나의 흐름으로 다루는 공간디자인 스튜디오입니다. 기획에서 설계·시공·연출까지, 공간의 전 과정을 함께합니다.", "email": "yuna@soroplan.com", "telephone": "+82-10-9093-9622", "foundingDate": "2025-06-26", "taxID": "208-30-55066", "founder": {"@type": "Person", "name": "이유나", "jobTitle": "대표"}, "address": {"@type": "PostalAddress", "streetAddress": "서울특별시 강남구 봉은사로 317, 3층 3194호", "addressLocality": "강남구", "addressRegion": "서울특별시", "addressCountry": "KR"}, "areaServed": {"@type": "Place", "name": "Seoul, Korea"}, "sameAs": ["https://www.instagram.com/soroplanning"], "knowsAbout": ["전시 기획", "공공디자인", "경관디자인", "팝업 · 행사", "학술 용역"]}
+</script>
+<noscript><style>.rv{opacity:1!important;transform:none!important}.hero-anim{opacity:1!important;transform:none!important;animation:none!important}</style></noscript>
+<style>
+/* ============ tokens ============ */
+:root{
+  --f-sans: Pretendard, "Pretendard Variable", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+  --f-kr: Hahmlet, "Nanum Myeongjo", "Apple SD Gothic Neo", serif;
+  --f-en: "Bodoni Moda", Didot, "Times New Roman", serif;
+  --ease: cubic-bezier(.16,1,.3,1);
+  --gut: clamp(18px, 4vw, 64px);
+}
+html[data-theme="ivory"]{
+  --bg:#F7F5F0; --surface:#FFFDF9; --plate:#EDE8DE; --ink:#161615; --mute:#6B675E;
+  --accent:#1F3A2E; --line:rgba(22,22,21,.14); --line2:rgba(22,22,21,.07);
+  --wash:rgba(31,58,46,.055); --barbg:rgba(247,245,240,.85); --sel:#1F3A2E;
+}
+/* ============ base ============ */
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+html,body{margin:0;padding:0}
+body{
+  background:var(--bg);color:var(--ink);
+  font-family:var(--f-sans);font-size:15px;line-height:1.72;letter-spacing:-.012em;
+  -webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;
+  overflow-x:hidden;
+  transition:background .5s var(--ease), color .5s var(--ease);
+}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+::selection{background:var(--sel);color:var(--bg)}
+:focus-visible{outline:1px solid var(--accent);outline-offset:3px}
+.wrap{width:100%;max-width:1440px;margin:0 auto;padding-left:var(--gut);padding-right:var(--gut)}
+.en{font-family:var(--f-en)}
+.micro{font-size:9.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--mute);font-weight:400}
+
+/* ============ site nav ============ */
+.snav{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;padding-top:clamp(18px,3vw,30px);padding-bottom:clamp(14px,2vw,20px);border-bottom:1px solid var(--line)}
+.brand{display:block}
+.brand .bd{display:block;font-family:var(--f-en);font-size:clamp(12px,1.3vw,14px);letter-spacing:.3em;text-transform:uppercase;line-height:1}
+.brand .bk{display:block;margin-top:7px;font-size:9.5px;letter-spacing:.16em;color:var(--mute)}
+.nav-links{display:flex;align-items:baseline;gap:clamp(10px,2.2vw,30px);flex-wrap:wrap;justify-content:flex-end}
+.nav-links a{
+  text-decoration:none;font-size:10px;letter-spacing:.18em;text-transform:uppercase;
+  display:inline-flex;align-items:baseline;gap:6px;padding-bottom:2px;
+  border-bottom:1px solid transparent;transition:border-color .4s,color .4s;
+}
+.nav-links a em{font-family:var(--f-en);font-style:normal;font-size:8.5px;letter-spacing:.08em;color:var(--accent)}
+.nav-links a:hover{border-bottom-color:var(--accent);color:var(--accent)}
+@media(max-width:430px){
+  .nav-links a em{display:none}
+  .nav-links{gap:11px}
+  .nav-links a{font-size:9.5px;letter-spacing:.14em}
+  .brand .bd{font-size:11.5px;letter-spacing:.26em}
+  .brand .bk{font-size:8.5px}
+}
+
+/* ============ hero ============ */
+.hero{padding-top:clamp(44px,8vw,104px);padding-bottom:clamp(34px,5vw,64px);position:relative}
+.hero-line{display:flex;justify-content:space-between;gap:20px;align-items:baseline}
+.hero-grid{display:block}
+.hero-title{
+  font-family:var(--f-kr);font-weight:400;
+  font-size:clamp(33px,8.8vw,104px);line-height:1.06;letter-spacing:-.035em;
+  margin:clamp(26px,5vw,56px) 0 0;max-width:100%;
+}
+.h1-t{white-space:pre-line}
+.hero-en{
+  font-family:var(--f-en);font-style:italic;font-weight:400;
+  font-size:clamp(18px,2.6vw,30px);line-height:1.32;letter-spacing:-.01em;
+  color:var(--mute);margin:clamp(16px,2.6vw,26px) 0 0;max-width:26ch;
+}
+.hero-sub{font-size:clamp(13.5px,1.5vw,15.5px);line-height:1.85;color:var(--mute);margin:clamp(18px,2.6vw,26px) 0 0;max-width:48ch}
+.hero-aside{border-top:1px solid var(--line);margin-top:clamp(30px,5vw,44px);padding-top:14px}
+.as{margin:0 0 14px}
+.as:last-child{margin-bottom:0}
+.as .k{display:block;font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);margin-bottom:3px}
+.as .v{display:block;font-size:12.5px;line-height:1.65;letter-spacing:-.005em}
+@media(min-width:980px){
+  .hero-grid{display:grid;grid-template-columns:minmax(0,1fr) 292px;column-gap:clamp(32px,5vw,72px);align-items:end}
+  .hero-aside{border-top:0;border-left:1px solid var(--line);padding:2px 0 4px clamp(20px,2vw,28px);margin-top:0}
+}
+.cue{display:flex;align-items:center;gap:12px;margin-top:clamp(34px,6vw,72px);color:var(--mute)}
+.cue span{font-family:var(--f-en);font-size:9px;letter-spacing:.26em;text-transform:uppercase}
+.cue i{display:block;width:72px;height:1px;background:var(--line2);position:relative;overflow:hidden}
+.cue i::after{content:'';position:absolute;top:0;left:0;width:34%;height:1px;background:var(--accent);animation:cue 2.8s var(--ease) infinite}
+@keyframes cue{0%{transform:translateX(-110%)}55%,100%{transform:translateX(320%)}}
+
+/* ============ sections ============ */
+.sec{padding-top:clamp(52px,8vw,112px);scroll-margin-top:28px}
+.hero{scroll-margin-top:28px}
+.sec-hd{display:grid;grid-template-columns:auto 1fr auto;align-items:baseline;column-gap:clamp(10px,2vw,20px);border-top:1px solid var(--ink);padding-top:14px}
+.sec-no{font-family:var(--f-en);font-size:10.5px;letter-spacing:.16em;color:var(--accent);white-space:nowrap}
+.sec-title{font-family:var(--f-en);font-weight:400;font-size:clamp(25px,4.4vw,48px);line-height:.95;letter-spacing:-.02em;margin:0}
+.sec-ko{font-size:9.5px;letter-spacing:.22em;color:var(--mute);white-space:nowrap}
+.sec-note{margin:clamp(16px,2.4vw,22px) 0 0;font-size:12.5px;line-height:1.85;color:var(--mute);max-width:58ch}
+
+/* ============ work plates ============ */
+.plates{display:grid;grid-template-columns:1fr;gap:clamp(40px,6vw,60px);margin-top:clamp(30px,5vw,60px);align-items:start}
+.pl{min-width:0}
+.plate-art{position:relative;overflow:hidden;background:var(--plate);aspect-ratio:4/3;isolation:isolate}
+.plate-art::after{content:'';position:absolute;inset:0;border:1px solid var(--line2);pointer-events:none}
+.plate-img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.pl:hover .plate-img{transform:scale(1.025)}
+.plate-svg{width:100%;height:100%}
+.gf{stroke:var(--ink);stroke-opacity:.055;stroke-width:1}
+.gl{fill:none;stroke:var(--ink);stroke-opacity:.24;stroke-width:1}
+.gs{fill:none;stroke:var(--ink);stroke-opacity:.46;stroke-width:1.1}
+.gst{fill:none;stroke:var(--accent);stroke-opacity:.6;stroke-width:1.3}
+.gd{stroke:var(--ink);stroke-opacity:.3;stroke-width:1;stroke-dasharray:2 4}
+.fd{fill:var(--accent)}
+.fw{fill:var(--accent);fill-opacity:.1}
+.gm{font-family:var(--f-en);font-size:10px;letter-spacing:.22em;fill:var(--ink);fill-opacity:.32}
+.plate-cap{display:flex;align-items:baseline;justify-content:space-between;gap:12px;border-top:1px solid var(--ink);margin-top:14px;padding-top:9px;transition:border-color .5s var(--ease)}
+.pl:hover .plate-cap{border-top-color:var(--accent)}
+.pl:hover .plate-no{color:var(--accent)}
+.plate-no{font-family:var(--f-en);font-size:10px;letter-spacing:.18em;color:var(--accent);transition:color .5s var(--ease)}
+.plate-meta{font-size:9px;letter-spacing:.18em;text-transform:uppercase;color:var(--mute);text-align:right}
+.plate-title{font-family:var(--f-kr);font-weight:400;font-size:clamp(17px,1.7vw,22px);line-height:1.42;letter-spacing:-.028em;margin:10px 0 0}
+.plate-desc{font-size:12.5px;line-height:1.8;color:var(--mute);margin:8px 0 0;max-width:46ch}
+.plate-foot{display:flex;justify-content:space-between;gap:12px;margin:14px 0 0;font-size:10.5px;letter-spacing:.04em;color:var(--mute);border-top:1px solid var(--line2);padding-top:9px}
+
+/* ============ photo plate ============ */
+.pl-open{position:absolute;inset:0;z-index:1;display:block;width:100%;height:100%;padding:0;border:0;background:transparent;cursor:zoom-in}
+.pl-open:focus-visible{outline:1px solid var(--bg);outline-offset:-6px}
+.pl-count{position:absolute;right:0;bottom:0;z-index:2;font-family:var(--f-en);font-size:8.5px;letter-spacing:.16em;text-transform:uppercase;line-height:1;padding:5px 8px;background:rgba(22,22,21,.5);color:#F7F5F0;pointer-events:none;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+
+/* ============ project lightbox ============ */
+.lb{display:none;position:fixed;inset:0;z-index:110;background:var(--bg);overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+.lb.on{display:block}
+.lb-bar{position:sticky;top:0;z-index:3;display:flex;align-items:center;gap:10px;padding:calc(10px + env(safe-area-inset-top)) var(--gut) 10px;background:var(--barbg);-webkit-backdrop-filter:blur(18px) saturate(1.2);backdrop-filter:blur(18px) saturate(1.2);border-bottom:1px solid var(--line)}
+.lb-no{font-family:var(--f-en);font-size:10px;letter-spacing:.16em;color:var(--accent);flex:none}
+.lb-k{flex:1 1 auto;min-width:0;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lb-x{flex:none;font:inherit;font-size:10px;letter-spacing:.1em;padding:6px 9px;border:1px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;transition:background .3s,color .3s}
+.lb-x:hover{background:var(--ink);color:var(--bg)}
+.lb-body{padding:0 var(--gut) calc(64px + env(safe-area-inset-bottom))}
+.lb-head{padding-top:clamp(22px,4vw,40px);max-width:62ch}
+.lb-title{font-family:var(--f-kr);font-weight:400;font-size:clamp(21px,4vw,34px);line-height:1.34;letter-spacing:-.03em;margin:10px 0 0}
+.lb-meta{display:flex;flex-wrap:wrap;gap:4px 14px;margin:12px 0 0;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.lb-meta span+span::before{content:'· ';color:var(--mute)}
+.lb-desc{font-size:13.5px;line-height:1.9;color:var(--mute);margin:14px 0 0;max-width:52ch}
+.lb-figs{display:grid;gap:clamp(8px,1.6vw,14px);margin-top:clamp(20px,3.2vw,34px)}
+.lb-fig{margin:0;position:relative;background:var(--plate)}
+.lb-fig img{display:block;width:100%;height:auto}
+.lb-fn{position:absolute;left:0;top:0;font-family:var(--f-en);font-size:8.5px;letter-spacing:.16em;line-height:1;padding:4px 7px;background:rgba(22,22,21,.42);color:#F7F5F0}
+.lb-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:clamp(24px,4vw,40px);border-top:1px solid var(--line);padding-top:14px}
+.lb-nav{font:inherit;font-size:10px;letter-spacing:.12em;text-transform:uppercase;padding:8px 11px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer;transition:border-color .3s,color .3s}
+.lb-nav:hover{border-color:var(--accent);color:var(--accent)}
+body.lb-open{overflow:hidden}
+@media(min-width:900px){.lb-figs,.lb-head{max-width:1120px}}
+
+@media(min-width:900px){
+  .plates{grid-template-columns:repeat(12,1fr);column-gap:clamp(16px,2.4vw,34px);row-gap:clamp(48px,7vw,92px)}
+  .pl:nth-child(6n+1){grid-column:1/span 7}
+  .pl:nth-child(6n+2){grid-column:9/span 4;margin-top:clamp(36px,8vw,110px)}
+  .pl:nth-child(6n+3){grid-column:2/span 5}
+  .pl:nth-child(6n+4){grid-column:8/span 5;margin-top:clamp(20px,4vw,52px)}
+  .pl:nth-child(6n+5){grid-column:1/span 4}
+  .pl:nth-child(6n+6){grid-column:6/span 7;margin-top:clamp(24px,5vw,70px)}
+  .pl:nth-child(6n+2) .plate-art{aspect-ratio:3/4}
+  .pl:nth-child(6n+5) .plate-art{aspect-ratio:1/1}
+  .pl:nth-child(6n+4) .plate-art{aspect-ratio:5/4}
+}
+
+/* ============ archive index ============ */
+.arch{margin-top:clamp(50px,8vw,96px)}
+.arch-hd{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:1px solid var(--ink);padding-top:12px}
+.arch-ttl{font-family:var(--f-en);font-weight:400;font-size:clamp(10px,1.2vw,12.5px);letter-spacing:.26em;text-transform:uppercase;line-height:1;margin:0;color:var(--ink)}
+.arch-ttl b{font-weight:400;color:var(--accent)}
+.arch-ko{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute);white-space:nowrap;flex:none}
+.arch-list{list-style:none;margin:clamp(14px,2.2vw,22px) 0 0;padding:0;border-top:1px solid var(--line2)}
+.arch-row{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:12px;row-gap:3px;padding:clamp(13px,1.8vw,17px) 0;border-bottom:1px solid var(--line2);align-items:baseline;transition:border-color .5s var(--ease)}
+.ar-y{grid-column:1;grid-row:1;font-family:var(--f-en);font-size:10px;letter-spacing:.16em;color:var(--accent);transition:color .5s var(--ease)}
+.ar-ty{grid-column:2;grid-row:1;font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);text-align:right}
+.ar-c{grid-column:1/-1;grid-row:2;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
+.ar-t{grid-column:1/-1;grid-row:3;font-family:var(--f-kr);font-size:clamp(15px,1.7vw,19px);line-height:1.45;letter-spacing:-.028em;color:var(--ink)}
+@media(max-width:560px){
+  .arch-hd{flex-wrap:wrap;row-gap:4px}
+  .arch-ttl{font-size:9.5px;letter-spacing:.2em}
+  .arch-ko{font-size:8.5px;letter-spacing:.16em}
+}
+@media(min-width:760px){
+  .arch-row{grid-template-columns:5.5em minmax(0,12em) minmax(0,1fr) minmax(0,10.5em);column-gap:clamp(14px,2.2vw,30px)}
+  .ar-y{grid-column:1;grid-row:1}
+  .ar-c{grid-column:2;grid-row:1}
+  .ar-t{grid-column:3;grid-row:1}
+  .ar-ty{grid-column:4;grid-row:1}
+  .arch-row:hover{border-bottom-color:var(--accent)}
+  .arch-row:hover .ar-y{color:var(--ink)}
+}
+
+/* ============ practice ============ */
+.prac{margin-top:clamp(22px,3.4vw,34px);border-bottom:1px solid var(--line)}
+.prac-row{
+  display:grid;grid-template-columns:32px minmax(0,1fr);column-gap:12px;row-gap:6px;
+  padding:clamp(18px,2.6vw,26px) 0;border-top:1px solid var(--line);
+  transition:transform .7s var(--ease);
+}
+.prac-no{grid-column:1;grid-row:1;font-family:var(--f-en);font-size:10px;letter-spacing:.14em;color:var(--accent);padding-top:.5em}
+.prac-t{grid-column:2;grid-row:1;margin:0;font-family:var(--f-kr);font-weight:400;font-size:clamp(19px,2.3vw,27px);line-height:1.35;letter-spacing:-.03em}
+.prac-d{grid-column:2;grid-row:2;margin:0;font-size:13px;line-height:1.8;color:var(--mute);max-width:52ch}
+.prac-tools{grid-column:2;grid-row:3;display:flex;gap:6px;flex-wrap:wrap}
+@media(min-width:820px){
+  .prac-row{grid-template-columns:clamp(40px,5vw,72px) minmax(0,1fr) minmax(0,1.05fr);column-gap:clamp(16px,3vw,44px)}
+  .prac-d{grid-column:3;grid-row:1;padding-top:.45em}
+  .prac-tools{grid-column:2/span 2;grid-row:2}
+  .prac-row:hover{transform:translateX(7px)}
+}
+
+/* ============ studio ============ */
+.studio-grid{display:grid;gap:clamp(30px,5vw,60px);margin-top:clamp(28px,4vw,44px)}
+@media(min-width:900px){.studio-grid{grid-template-columns:1.02fr 1fr;column-gap:clamp(40px,6vw,92px);align-items:start}}
+.slogan{font-family:var(--f-en);font-style:italic;font-size:clamp(20px,2.6vw,31px);line-height:1.28;letter-spacing:-.01em;margin:0}
+.intro{font-size:14px;line-height:1.95;color:var(--ink);margin:clamp(16px,2.4vw,24px) 0 0;max-width:50ch}
+.career{font-size:12px;line-height:1.9;color:var(--mute);margin:clamp(14px,2vw,20px) 0 0;border-left:1px solid var(--line);padding-left:14px;max-width:50ch}
+.facts{margin:0}
+.fact{display:grid;grid-template-columns:clamp(72px,9vw,92px) minmax(0,1fr);column-gap:14px;padding:11px 0;border-top:1px solid var(--line)}
+.fact:last-of-type{border-bottom:1px solid var(--line)}
+.fact dt{font-size:8.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute);padding-top:4px}
+.fact dd{margin:0;font-size:12.5px;line-height:1.7}
+.certs{list-style:none;margin:clamp(22px,3vw,30px) 0 0;padding:0;border-top:1px solid var(--line)}
+.cert{padding:13px 0;border-bottom:1px solid var(--line)}
+.cert b{display:block;font-weight:500;font-size:12.5px;letter-spacing:-.01em}
+.cert span{display:block;font-size:11px;line-height:1.7;color:var(--mute);margin-top:2px}
+.cert .cn{font-family:var(--f-en);letter-spacing:.06em}
+@media(min-width:560px){
+  .certs{display:grid;grid-template-columns:1fr 1fr;column-gap:0}
+  .cert{padding-right:16px}
+  .cert:nth-child(odd){border-right:1px solid var(--line)}
+  .cert:nth-child(even){padding-left:16px}
+}
+
+/* ============ advisory & research ============ */
+.adv{margin-top:clamp(42px,6.4vw,80px);border-top:1px solid var(--ink);padding-top:clamp(12px,1.6vw,16px)}
+.adv-hd{display:flex;align-items:baseline;justify-content:space-between;gap:10px 16px;flex-wrap:wrap}
+.adv-ttl{font-family:var(--f-en);font-weight:400;font-size:clamp(10px,1.2vw,12.5px);letter-spacing:.26em;text-transform:uppercase;line-height:1;margin:0;color:var(--ink)}
+.adv-ttl b{font-weight:400;color:var(--accent)}
+.adv-ko{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute);white-space:nowrap;flex:none}
+.adv-note{margin:11px 0 0;font-size:11.5px;line-height:1.8;color:var(--mute);max-width:54ch}
+.adv-list{list-style:none;margin:clamp(16px,2.4vw,24px) 0 0;padding:0}
+.adv-row{
+  display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:12px;row-gap:2px;align-items:baseline;
+  padding:clamp(13px,1.9vw,17px) 0 clamp(13px,1.9vw,17px) clamp(12px,1.7vw,18px);
+  border-left:3px solid var(--accent);border-bottom:1px solid var(--line2);
+  background:linear-gradient(90deg,var(--wash),rgba(0,0,0,0) 64%);
+}
+.adv-no{grid-column:1;grid-row:1;font-family:var(--f-en);font-size:10px;letter-spacing:.14em;color:var(--accent);padding-top:.42em}
+.adv-inst{grid-column:2;grid-row:1;min-width:0;font-family:var(--f-sans);font-weight:700;font-size:clamp(16px,2vw,20.5px);line-height:1.38;letter-spacing:-.032em;color:var(--ink)}
+.adv-role{grid-column:2;grid-row:2;display:flex;flex-wrap:wrap;align-items:baseline;gap:3px 9px;margin-top:5px;min-width:0}
+.adv-role b{font-size:12.5px;font-weight:700;letter-spacing:-.005em;color:var(--ink)}
+.adv-role span{font-size:10.5px;letter-spacing:.02em;color:var(--mute)}
+.adv-term{grid-column:2;grid-row:3;font-family:var(--f-en);font-size:9.5px;letter-spacing:.1em;color:var(--mute);white-space:nowrap;padding-top:4px}
+@media(min-width:760px){
+  .adv-row{grid-template-columns:auto minmax(0,1fr) minmax(0,.5fr) auto;column-gap:clamp(16px,2.4vw,30px);row-gap:0;align-items:baseline}
+  .adv-no{grid-column:1;grid-row:1}
+  .adv-inst{grid-column:2;grid-row:1}
+  .adv-role{grid-column:3;grid-row:1;margin-top:0}
+  .adv-term{grid-column:4;grid-row:1;padding-top:0;text-align:right}
+}
+
+/* ============ band ============ */
+.band{border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:clamp(48px,8vw,110px);overflow:hidden;padding:13px 0;position:relative}
+.band-track{display:flex;width:max-content;animation:mq 64s linear infinite}
+.band-track span{
+  font-family:var(--f-en);font-size:clamp(12px,1.4vw,16px);letter-spacing:.32em;text-transform:uppercase;
+  color:var(--mute);padding-right:2.6em;white-space:nowrap;opacity:.85;
+}
+@keyframes mq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* ============ contact ============ */
+.contact-body{margin-top:clamp(26px,4vw,40px)}
+.contact-k{font-family:var(--f-kr);font-size:clamp(19px,3vw,30px);line-height:1.4;letter-spacing:-.03em;margin:0 0 clamp(20px,3vw,30px);max-width:22ch}
+.mail-line{display:flex;align-items:flex-end;gap:14px;flex-wrap:wrap}
+.contact-mail{
+  font-family:var(--f-en);font-size:clamp(21px,4.6vw,52px);line-height:1.05;letter-spacing:-.025em;
+  text-decoration:none;word-break:break-word;border-bottom:1px solid var(--line);padding-bottom:8px;margin:0;
+  user-select:text;-webkit-user-select:text;
+  transition:color .4s,border-color .4s;
+}
+a.contact-mail:hover{color:var(--accent);border-bottom-color:var(--accent)}
+.crows{display:grid;margin:clamp(28px,4vw,44px) 0 0;border-top:1px solid var(--line)}
+.crow{display:grid;grid-template-columns:1fr;gap:3px;padding:14px 0;border-bottom:1px solid var(--line)}
+.crow dt{font-size:8.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute)}
+.crow dd{margin:0;font-size:13px;line-height:1.75;white-space:pre-line}
+.crow dd a{text-decoration:none;border-bottom:1px solid var(--line);transition:border-color .3s,color .3s}
+.crow dd a:hover{color:var(--accent);border-bottom-color:var(--accent)}
+@media(min-width:700px){.crows{grid-template-columns:1fr 1fr;column-gap:clamp(24px,4vw,56px)}}
+.foot{
+  border-top:1px solid var(--ink);margin-top:clamp(44px,7vw,92px);
+  padding:18px 0 36px;
+  display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-between;
+  font-size:10px;letter-spacing:.04em;color:var(--mute);
+}
+
+/* ============ reveal ============ */
+.js .rv{opacity:0;transform:translateY(20px)}
+.js .rv.in{opacity:1;transform:none;transition:opacity .95s var(--ease),transform .95s var(--ease);transition-delay:var(--d,0ms)}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .js .rv{opacity:1!important;transform:none!important;transition:none!important}
+  .band-track,.cue i::after,.hero-anim{animation:none!important}
+  .plate-img,.prac-row{transition:none!important}
+}
+.hero-anim{opacity:0;transform:translateY(16px);animation:hin 1.15s var(--ease) .12s forwards}
+@keyframes hin{to{opacity:1;transform:none}}
+
+/* ============ public site additions ============ */
+.foot a{text-decoration:none;border-bottom:1px solid var(--line2);transition:border-color .3s,color .3s}
+.foot a:hover{color:var(--accent);border-bottom-color:var(--accent)}
+.lb-title,.lb-desc,.contact-mail{overflow-wrap:anywhere}
+
+</style>
+</head>
+<body>
+<header class="snav wrap"><div class="brand"><span class="bd">SORO PLANNING</span><span class="bk">소로플래닝 · 공간디자인 스튜디오</span></div><nav class="nav-links"><a href="#work"><em>01</em>Work</a><a href="#practice"><em>02</em>Practice</a><a href="#studio"><em>03</em>Studio</a><a href="#contact"><em>04</em>Contact</a></nav></header><section class="hero wrap" id="top"><div class="hero-line hero-anim"><span class="micro">Spatial Experience Studio</span><span class="micro">Seoul, Korea</span></div><div class="hero-grid hero-anim" style="animation-delay:.24s"><div class="hero-main"><h1 class="hero-title"><span class="h1-t">공간을 기획하고,
+설계하고,
+그 안의 경험을
+만듭니다.</span></h1><p class="hero-en">Beyond design, spatial experience.</p><p class="hero-sub">소로플래닝은 전시와 공공디자인, 팝업과 학술용역을 하나의 흐름으로 다루는 공간디자인 스튜디오입니다. 기획에서 설계·시공·연출까지, 공간의 전 과정을 함께합니다.</p></div><aside class="hero-aside"><p class="as"><span class="k">Established</span><span class="v">2025. 06. 26 — Seoul</span></p><p class="as"><span class="k">Practice</span><span class="v">전시 · 공공디자인 · 팝업 · 학술용역</span></p><p class="as"><span class="k">Certificate</span><span class="v">여성기업 · 산업디자인전문회사(환경디자인) · 직접생산확인(전시)</span></p></aside></div><div class="cue"><span>Scroll</span><i></i></div></section><section class="sec wrap" id="work"><div class="sec-hd"><span class="sec-no">01</span><h2 class="sec-title">Selected Work</h2><span class="sec-ko">주요 프로젝트</span></div><p class="sec-note">2025년 창업 이후 수행한 공공 사업과, 그 이전 대표가 수행한 공공디자인·연구 작업을 함께 실었습니다. 작업 사진을 누르면 크게 볼 수 있습니다.</p><div class="plates"><article class="pl rv" style="--d:0ms"><div class="plate-art"><img class="plate-img" src="images/savechildren-1.jpg" alt="세이브더칠드런 국회도서관 전시 제안 작업 사진" decoding="async"><button type="button" class="pl-open" data-i="0" aria-label="세이브더칠드런 국회도서관 전시 제안 사진 자세히 보기"></button><span class="pl-count">04 Photos</span></div><div class="plate-cap"><span class="plate-no">01</span><span class="plate-meta">전시기획 제안</span></div><h3 class="plate-title">세이브더칠드런 국회도서관 전시 제안</h3><p class="plate-desc">‘자녀 살해 후 자살 사건’이라는 사회적 비극을 조명해 피해 아동 보호에 대한 공감대와 정책 변화를 이끌어내기 위한 국회도서관 전시 제안입니다. 공간 디자인의 심리적 요소를 활용해 관람객이 아동 인권의 무게를 체감하는 몰입형 전시 환경을 구성했습니다.</p><p class="plate-foot"><span>세이브더칠드런</span><span>2025</span></p></article><article class="pl rv" style="--d:70ms"><div class="plate-art"><img class="plate-img" src="images/popup-1.jpg" alt="팝업놀이터 조성용역 작업 사진" decoding="async" loading="lazy" style="object-position:100% 50%"><button type="button" class="pl-open" data-i="1" aria-label="팝업놀이터 조성용역 사진 자세히 보기"></button><span class="pl-count">03 Photos</span></div><div class="plate-cap"><span class="plate-no">02</span><span class="plate-meta">팝업 · 놀이터</span></div><h3 class="plate-title">팝업놀이터 조성용역</h3><p class="plate-desc">지자체 축제와 문화재단 전시에 연계해 조성한 팝업놀이터입니다. 아이들의 놀이 흐름을 중심으로 체험 모듈과 포토존, 동선을 구성했습니다.</p><p class="plate-foot"><span>금천구청 · 동대문문화재단</span><span>2025</span></p></article><article class="pl rv" style="--d:140ms"><div class="plate-art"><img class="plate-img" src="images/park-playground-1.jpg" alt="공원 내 실내놀이터 조성 가이드라인 작업 사진" decoding="async" loading="lazy"><button type="button" class="pl-open" data-i="2" aria-label="공원 내 실내놀이터 조성 가이드라인 사진 자세히 보기"></button><span class="pl-count">03 Photos</span></div><div class="plate-cap"><span class="plate-no">03</span><span class="plate-meta">연구용역</span></div><h3 class="plate-title">공원 내 실내놀이터 조성 가이드라인</h3><p class="plate-desc">공원 안 실내놀이터의 조성 기준을 담은 가이드라인. 공간 구성과 안전, 운영의 원칙을 정리했습니다.</p><p class="plate-foot"><span>서울특별시 공원정책과</span><span>2025</span></p></article><article class="pl rv" style="--d:0ms"><div class="plate-art"><img class="plate-img" src="images/icarehome-1.jpg" alt="i CARE HOME 학대피해아동쉼터 공간 구성 작업 사진" decoding="async" loading="lazy"><button type="button" class="pl-open" data-i="3" aria-label="i CARE HOME 학대피해아동쉼터 공간 구성 사진 자세히 보기"></button><span class="pl-count">04 Photos</span></div><div class="plate-cap"><span class="plate-no">04</span><span class="plate-meta">공간 가이드라인</span></div><h3 class="plate-title">i CARE HOME 학대피해아동쉼터 공간 구성</h3><p class="plate-desc">쉼터의 환경을 개선하고, 공간 구성의 기준을 가이드라인으로 만들었습니다.</p><p class="plate-foot"><span>현대자동차그룹 · 굿네이버스</span><span>2024–2025</span></p></article><article class="pl rv" style="--d:70ms"><div class="plate-art"><img class="plate-img" src="images/chilseong-1.jpg" alt="칠성보금자리 커뮤니티센터 놀이공간 작업 사진" decoding="async" loading="lazy"><button type="button" class="pl-open" data-i="4" aria-label="칠성보금자리 커뮤니티센터 놀이공간 사진 자세히 보기"></button><span class="pl-count">03 Photos</span></div><div class="plate-cap"><span class="plate-no">05</span><span class="plate-meta">공간디자인 · 시공</span></div><h3 class="plate-title">칠성보금자리 커뮤니티센터 놀이공간</h3><p class="plate-desc">주거 단지 커뮤니티센터의 기능을 확충한 놀이공간 인테리어를 맡았습니다.</p><p class="plate-foot"><span>괴산군</span><span>2025</span></p></article><article class="pl rv" style="--d:140ms"><div class="plate-art"><img class="plate-img" src="images/wonju-ganhyeon-1.jpg" alt="간현관광지 주변 관광개발 기본계획 수립용역 작업 사진" decoding="async" loading="lazy"><button type="button" class="pl-open" data-i="5" aria-label="간현관광지 주변 관광개발 기본계획 수립용역 사진 자세히 보기"></button><span class="pl-count">03 Photos</span></div><div class="plate-cap"><span class="plate-no">06</span><span class="plate-meta">관광 기본계획</span></div><h3 class="plate-title">간현관광지 주변 관광개발 기본계획 수립용역</h3><p class="plate-desc">원주 간현관광지의 지형적 특성과 인문 자원을 분석해 중장기 관광개발 마스터플랜을 수립했습니다. 단계별 관광 투어 프로그램과 동선, 공간 재배치, 차별화된 콘텐츠를 구체화했습니다.</p><p class="plate-foot"><span>원주시청</span><span>2017</span></p></article><article class="pl rv" style="--d:0ms"><div class="plate-art"><img class="plate-img" src="images/wonju-station-1.jpg" alt="원주역 일원 철도 유휴부지 기본계획 수립 용역 작업 사진" decoding="async" loading="lazy"><button type="button" class="pl-open" data-i="6" aria-label="원주역 일원 철도 유휴부지 기본계획 수립 용역 사진 자세히 보기"></button><span class="pl-count">03 Photos</span></div><div class="plate-cap"><span class="plate-no">07</span><span class="plate-meta">기본계획 · 프로그램</span></div><h3 class="plate-title">원주역 일원 철도 유휴부지 기본계획 수립 용역</h3><p class="plate-desc">원주역과 주변 철도 유휴부지를 활용해 주제정원, 편의시설, 체험시설을 갖춘 지방전원으로 조성하는 계획을 수립했습니다. 사업규모 약 100,000㎡, 총사업비 60억 원.</p><p class="plate-foot"><span>원주시청</span><span>2017</span></p></article></div><div class="arch"><div class="arch-hd"><p class="arch-ttl">Archive <b>· Research &amp; Planning</b></p><span class="arch-ko">연구·계획 아카이브</span></div><ol class="arch-list"><li class="arch-row rv" style="--d:0ms"><span class="ar-y">2020</span><span class="ar-c">노원구청</span><span class="ar-t">노원구 공공디자인 진흥계획</span><span class="ar-ty">연구 · 컨설팅</span></li><li class="arch-row rv" style="--d:60ms"><span class="ar-y">2020</span><span class="ar-c">강화군청</span><span class="ar-t">늘(NLL) 평화의 철책길 디자인 및 스토리텔링 개발용역</span><span class="ar-ty">디자인 · 스토리텔링</span></li></ol></div></section><section class="sec wrap" id="practice"><div class="sec-hd"><span class="sec-no">02</span><h2 class="sec-title">Practice</h2><span class="sec-ko">수행 분야</span></div><div class="prac"><div class="prac-row rv" style="--d:0ms"><span class="prac-no">01</span><h3 class="prac-t">전시</h3><p class="prac-d">서사가 살아 있는 몰입형 전시. 기획과 공간 연출, 운영까지 한 팀이 맡습니다.</p></div><div class="prac-row rv" style="--d:60ms"><span class="prac-no">02</span><h3 class="prac-t">공공디자인</h3><p class="prac-d">공원과 거리, 경관을 다루는 공공 공간 설계. 조경기사와 환경디자인 전문회사의 기준으로 만듭니다.</p></div><div class="prac-row rv" style="--d:120ms"><span class="prac-no">03</span><h3 class="prac-t">팝업 · 행사</h3><p class="prac-d">장소와 브랜드의 성격을 살린 팝업과 이벤트. 놀이와 체험의 동선을 설계합니다.</p></div><div class="prac-row rv" style="--d:180ms"><span class="prac-no">04</span><h3 class="prac-t">학술 용역</h3><p class="prac-d">공공디자인 진흥계획과 조성 가이드라인. 정책을 공간의 언어로 옮기는 연구를 합니다.</p></div></div></section><section class="sec wrap" id="studio"><div class="sec-hd"><span class="sec-no">03</span><h2 class="sec-title">Studio</h2><span class="sec-ko">스튜디오</span></div><div class="studio-grid"><div class="studio-l rv"><p class="slogan">Beyond design, spatial experience.</p><p class="intro">소로플래닝은 2025년 6월 서울 강남에서 문을 연 공간디자인 스튜디오입니다. 공원과 도시환경, 전시와 놀이 환경을 연구하고 만듭니다. 공간의 기획부터 설계, 시공, 그 안을 채우는 콘텐츠까지 — 하나의 흐름으로 이어지는 작업을 지향합니다.</p><p class="career">대표 이유나 — 조경기사(2005) · 국민대학교 테크노디자인전문대학원 공간문화디자인 석사</p></div><div class="studio-r rv" style="--d:110ms"><dl class="facts"><div class="fact"><dt>대표</dt><dd>이유나  YUNA LEE</dd></div><div class="fact"><dt>개업</dt><dd>2025. 06. 26</dd></div><div class="fact"><dt>사업자등록번호</dt><dd>208-30-55066</dd></div><div class="fact"><dt>업종</dt><dd>전시·행사 대행, 인테리어 디자인, 인문·사회과학 연구개발</dd></div></dl><ul class="certs"><li class="cert"><b>여성기업확인서</b><span class="cn">제0111-2025-41881호</span><span>서초지방중소벤처기업청 · 2028. 07. 28까지</span></li><li class="cert"><b>중소기업확인서 (소기업)</b><span class="cn">제0010-2026-285910호</span><span>중소벤처기업부 · 2027. 03. 31까지</span></li><li class="cert"><b>산업디자인전문회사</b><span class="cn">제20953호</span><span>환경디자인 · 한국디자인진흥원</span></li><li class="cert"><b>직접생산확인증명서</b><span class="cn">제2025-0646-68314호</span><span>전시회기획및대행서비스</span></li></ul></div></div><div class="adv rv"><div class="adv-hd"><p class="adv-ttl">Advisory <b>· Research</b></p><span class="adv-ko">자문 · 연구위원</span></div><p class="adv-note">공공 공간과 경관, 정비사업의 심의 자문과 예술·과학 연구 자문을 함께 맡고 있습니다.</p><ul class="adv-list"><li class="adv-row"><span class="adv-no">01</span><b class="adv-inst">강북구청 공공디자인진흥위원회</b><span class="adv-role"><b>자문위원</b><span>공공디자인</span></span><span class="adv-term">2026. 04 위촉</span></li><li class="adv-row"><span class="adv-no">02</span><b class="adv-inst">구로구청 재개발·재건축위원회</b><span class="adv-role"><b>자문위원</b><span>정비사업·주거환경</span></span><span class="adv-term">2025. 07 위촉</span></li><li class="adv-row"><span class="adv-no">03</span><b class="adv-inst">통영시 경관위원회</b><span class="adv-role"><b>위원</b><span>경관·공공시설</span></span><span class="adv-term">2025. 10 위촉</span></li><li class="adv-row"><span class="adv-no">04</span><b class="adv-inst">광운대학교 숨우주예술연구소</b><span class="adv-role"><b>연구위원</b><span>예술·과학·교육 연계</span></span><span class="adv-term">2026. 06 위촉</span></li></ul></div></section><div class="band" aria-hidden="true"><div class="band-track"><span>SORO PLANNING — SPATIAL EXPERIENCE — 전시 · 공공디자인 · 팝업 · 학술용역 — </span><span>SORO PLANNING — SPATIAL EXPERIENCE — 전시 · 공공디자인 · 팝업 · 학술용역 — </span><span>SORO PLANNING — SPATIAL EXPERIENCE — 전시 · 공공디자인 · 팝업 · 학술용역 — </span><span>SORO PLANNING — SPATIAL EXPERIENCE — 전시 · 공공디자인 · 팝업 · 학술용역 — </span><span>SORO PLANNING — SPATIAL EXPERIENCE — 전시 · 공공디자인 · 팝업 · 학술용역 — </span><span>SORO PLANNING — SPATIAL EXPERIENCE — 전시 · 공공디자인 · 팝업 · 학술용역 — </span><span>SORO PLANNING — SPATIAL EXPERIENCE — 전시 · 공공디자인 · 팝업 · 학술용역 — </span><span>SORO PLANNING — SPATIAL EXPERIENCE — 전시 · 공공디자인 · 팝업 · 학술용역 — </span></div></div><section class="sec wrap" id="contact"><div class="sec-hd"><span class="sec-no">04</span><h2 class="sec-title">Contact</h2><span class="sec-ko">문의</span></div><div class="contact-body"><p class="contact-k">새로운 공간을 함께 그려보시겠어요?</p><div class="mail-line"><a class="contact-mail" href="mailto:yuna@soroplan.com">yuna@soroplan.com</a></div><dl class="crows"><div class="crow"><dt>Telephone</dt><dd><a href="tel:+821090939622">010-9093-9622</a></dd></div><div class="crow"><dt>Instagram</dt><dd><a href="https://www.instagram.com/soroplanning" target="_blank" rel="noopener">@soroplanning</a></dd></div><div class="crow"><dt>Website</dt><dd><a href="https://soroplan.com/" target="_blank" rel="noopener">www.soroplan.com</a></dd></div><div class="crow"><dt>Studio</dt><dd>서울특별시 강남구 봉은사로 317, 3층 3194호</dd></div></dl></div></section><footer class="foot wrap"><span>SORO PLANNING · 소로플래닝</span><span>대표 이유나 · 사업자등록번호 208-30-55066</span><span>서울특별시 강남구 봉은사로 317, 3층 3194호</span><span><a href="mailto:yuna@soroplan.com">yuna@soroplan.com</a> · <a href="https://soroplan.com/">www.soroplan.com</a></span><span>© 2026</span></footer>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="작업 사진 자세히 보기" aria-hidden="true"></div>
+<script>(function(){try{var els=document.querySelectorAll('.rv');if(!('IntersectionObserver' in window)){for(var i=0;i<els.length;i++){els[i].className+=' in';}return;}var io=new IntersectionObserver(function(en){for(var i=0;i<en.length;i++){if(en[i].isIntersecting){en[i].target.className+=' in';io.unobserve(en[i].target);}}},{rootMargin:'0px 0px -8% 0px',threshold:0.05});for(var j=0;j<els.length;j++){io.observe(els[j]);}}catch(e){var a=document.querySelectorAll('.rv');for(var k=0;k<a.length;k++){a[k].className+=' in';}}})();</script>
+<script>
+(function(){
+var D=[{"k": "세이브더칠드런", "t": "세이브더칠드런 국회도서관 전시 제안", "m": ["세이브더칠드런", "2025", "전시기획 제안"], "d": "‘자녀 살해 후 자살 사건’이라는 사회적 비극을 조명해 피해 아동 보호에 대한 공감대와 정책 변화를 이끌어내기 위한 국회도서관 전시 제안입니다. 공간 디자인의 심리적 요소를 활용해 관람객이 아동 인권의 무게를 체감하는 몰입형 전시 환경을 구성했습니다.", "imgs": ["images/savechildren-1.jpg", "images/savechildren-2.jpg", "images/savechildren-3.jpg", "images/savechildren-4.jpg"]}, {"k": "금천구청 · 동대문문화재단", "t": "팝업놀이터 조성용역", "m": ["금천구청 · 동대문문화재단", "2025", "팝업 · 놀이터"], "d": "지자체 축제와 문화재단 전시에 연계해 조성한 팝업놀이터입니다. 아이들의 놀이 흐름을 중심으로 체험 모듈과 포토존, 동선을 구성했습니다.", "imgs": ["images/popup-1.jpg", "images/popup-2.jpg", "images/popup-3.jpg"]}, {"k": "서울특별시 공원정책과", "t": "공원 내 실내놀이터 조성 가이드라인", "m": ["서울특별시 공원정책과", "2025", "연구용역"], "d": "공원 안 실내놀이터의 조성 기준을 담은 가이드라인. 공간 구성과 안전, 운영의 원칙을 정리했습니다.", "imgs": ["images/park-playground-1.jpg", "images/park-playground-2.jpg", "images/park-playground-3.jpg"]}, {"k": "현대자동차그룹 · 굿네이버스", "t": "i CARE HOME 학대피해아동쉼터 공간 구성", "m": ["현대자동차그룹 · 굿네이버스", "2024–2025", "공간 가이드라인"], "d": "쉼터의 환경을 개선하고, 공간 구성의 기준을 가이드라인으로 만들었습니다.", "imgs": ["images/icarehome-1.jpg", "images/icarehome-2.jpg", "images/icarehome-3.jpg", "images/icarehome-4.jpg"]}, {"k": "괴산군", "t": "칠성보금자리 커뮤니티센터 놀이공간", "m": ["괴산군", "2025", "공간디자인 · 시공"], "d": "주거 단지 커뮤니티센터의 기능을 확충한 놀이공간 인테리어를 맡았습니다.", "imgs": ["images/chilseong-1.jpg", "images/chilseong-2.jpg", "images/chilseong-3.jpg"]}, {"k": "원주시청", "t": "간현관광지 주변 관광개발 기본계획 수립용역", "m": ["원주시청", "2017", "관광 기본계획"], "d": "원주 간현관광지의 지형적 특성과 인문 자원을 분석해 중장기 관광개발 마스터플랜을 수립했습니다. 단계별 관광 투어 프로그램과 동선, 공간 재배치, 차별화된 콘텐츠를 구체화했습니다.", "imgs": ["images/wonju-ganhyeon-1.jpg", "images/wonju-ganhyeon-2.jpg", "images/wonju-ganhyeon-3.jpg"]}, {"k": "원주시청", "t": "원주역 일원 철도 유휴부지 기본계획 수립 용역", "m": ["원주시청", "2017", "기본계획 · 프로그램"], "d": "원주역과 주변 철도 유휴부지를 활용해 주제정원, 편의시설, 체험시설을 갖춘 지방전원으로 조성하는 계획을 수립했습니다. 사업규모 약 100,000㎡, 총사업비 60억 원.", "imgs": ["images/wonju-station-1.jpg", "images/wonju-station-2.jpg", "images/wonju-station-3.jpg"]}];
+var lb=document.getElementById('lb');
+var cur=null,lastFocus=null;
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+function pad(n){return (n<10?'0':'')+n;}
+function html(i){
+  var p=D[i],s='',k;
+  s+='<div class="lb-bar"><span class="lb-no">'+pad(i+1)+' / '+pad(D.length)+'</span>'
+    +'<span class="lb-k">'+esc(p.k)+'</span>'
+    +'<button type="button" class="lb-x" data-lb="close">닫기 ✕</button></div>';
+  s+='<div class="lb-body">';
+  s+='<div class="lb-head"><h2 class="lb-title">'+esc(p.t)+'</h2><p class="lb-meta">';
+  for(k=0;k<p.m.length;k++) s+='<span>'+esc(p.m[k])+'</span>';
+  s+='</p>';
+  if(p.d) s+='<p class="lb-desc">'+esc(p.d)+'</p>';
+  s+='</div>';
+  s+='<div class="lb-figs">';
+  for(k=0;k<p.imgs.length;k++){
+    s+='<figure class="lb-fig"><img src="'+esc(p.imgs[k])+'" alt="'+esc(p.t)+' 사진 '+(k+1)+'" decoding="async" loading="lazy">'
+      +'<span class="lb-fn">'+pad(k+1)+'</span></figure>';
+  }
+  s+='</div>';
+  s+='<div class="lb-foot"><button type="button" class="lb-nav" data-lb="prev">← 이전 작업</button>'
+    +'<button type="button" class="lb-nav" data-lb="close">목록으로</button>'
+    +'<button type="button" class="lb-nav" data-lb="next">다음 작업 →</button></div>';
+  s+='</div>';
+  return s;
+}
+function draw(){
+  if(cur==null){ lb.classList.remove('on'); lb.innerHTML=''; lb.setAttribute('aria-hidden','true'); document.body.classList.remove('lb-open'); return; }
+  lb.innerHTML=html(cur);
+  lb.classList.add('on'); lb.setAttribute('aria-hidden','false');
+  document.body.classList.add('lb-open');
+  lb.scrollTop=0;
+}
+function open(i){
+  if(!(i>=0&&i<D.length)) return;
+  lastFocus=document.activeElement;
+  cur=i; draw();
+  var b=lb.querySelector('.lb-x'); if(b) b.focus();
+}
+function close(){
+  if(cur==null) return;
+  cur=null; draw();
+  if(lastFocus&&lastFocus.focus){ try{ lastFocus.focus(); }catch(e){} }
+  lastFocus=null;
+}
+function nav(d){ if(cur==null) return; cur=(cur+d+D.length)%D.length; draw(); }
+document.addEventListener('click',function(ev){
+  var t=ev.target; if(!t||!t.closest) return;
+  var op=t.closest('.pl-open');
+  if(op){ open(parseInt(op.getAttribute('data-i'),10)); return; }
+  var b=t.closest('[data-lb]');
+  if(!b) return;
+  var a=b.getAttribute('data-lb');
+  if(a==='close') close(); else if(a==='prev') nav(-1); else if(a==='next') nav(1);
+});
+document.addEventListener('keydown',function(ev){
+  if(cur==null) return;
+  if(ev.key==='Escape') close();
+  else if(ev.key==='ArrowLeft') nav(-1);
+  else if(ev.key==='ArrowRight') nav(1);
+});
+})();
+</script>
+</body>
+</html>
